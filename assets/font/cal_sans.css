@@ -1,0 +1,79 @@
+@font-face {
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  font-family: "Cal Sans";
+  src:
+    url(./cal_sans/CalSansTextUI-Regular.woff2) format("woff2"),
+    url(./cal_sans/CalSansTextUI-Regular.ttf) format("truetype");
+}
+
+@font-face {
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  font-family: "Cal Sans";
+  src:
+    url(./cal_sans/CalSansTextUI-Italic.woff2) format("woff2"),
+    url(./cal_sans/CalSansTextUI-Italic.ttf) format("truetype");
+}
+
+@font-face {
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  font-family: "Cal Sans";
+  src:
+    url(./cal_sans/CalSansTextUI-Medium.woff2) format("woff2"),
+    url(./cal_sans/CalSansTextUI-Medium.ttf) format("truetype");
+}
+
+@font-face {
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+  font-family: "Cal Sans";
+  src:
+    url(./cal_sans/CalSansTextUI-MediumItalic.woff2) format("woff2"),
+    url(./cal_sans/CalSansTextUI-MediumItalic.ttf) format("truetype");
+}
+
+@font-face {
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  font-family: "Cal Sans";
+  src:
+    url(./cal_sans/CalSansTextUI-SemiBold.woff2) format("woff2"),
+    url(./cal_sans/CalSansTextUI-SemiBold.ttf) format("truetype");
+}
+
+@font-face {
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+  font-family: "Cal Sans";
+  src:
+    url(./cal_sans/CalSansTextUI-SemiBoldItalic.woff2) format("woff2"),
+    url(./cal_sans/CalSansTextUI-SemiBoldItalic.ttf) format("truetype");
+}
+
+@font-face {
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  font-family: "Cal Sans";
+  src:
+    url(./cal_sans/CalSansTextUI-Bold.woff2) format("woff2"),
+    url(./cal_sans/CalSansTextUI-Bold.ttf) format("truetype");
+}
+
+@font-face {
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  font-family: "Cal Sans";
+  src:
+    url(./cal_sans/CalSansTextUI-BoldItalic.woff2) format("woff2"),
+    url(./cal_sans/CalSansTextUI-BoldItalic.ttf) format("truetype");
+}
